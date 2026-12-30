@@ -1,0 +1,1 @@
+{"batch": 8, "model": {"blend": "residual", "norm": false}, "dropout": 0, "lr": [0.0002, 0.001], "schedule": "cosine", "epochs": 100, "jitter": 0.2}
